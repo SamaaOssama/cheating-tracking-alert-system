@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# secrets — never commit your Firebase key
+firebase/*.json
+
+# generated
+*.pt
+alerts/alerts.db
+alerts/screenshots/*
+!alerts/screenshots/.gitkeep
+outputs/*
+!outputs/.gitkeep
+runs/

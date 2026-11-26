@@ -1,0 +1,8 @@
+ultralytics>=8.3.0      # YOLOv8 / YOLO11 + ByteTrack / BoT-SORT trackers
+lap>=0.5.12             # needed by the Ultralytics trackers
+opencv-python>=4.8
+numpy
+pillow>=10.0
+firebase-admin>=6.5     # Firestore + Firebase Storage
+plyer>=2.1              # optional: OS desktop notifications
+pytest                  # tests only
